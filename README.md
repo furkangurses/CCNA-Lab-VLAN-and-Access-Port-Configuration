@@ -1,4 +1,4 @@
-![Topology Diagram]()
+![Topology Diagram](https://github.com/furkangurses/CCNA-Lab-VLAN-and-Access-Port-Configuration/blob/main/345.PNG?raw=true)
 
 # 🖥️ CCNA Lab – VLAN and Access Port Configuration
 
